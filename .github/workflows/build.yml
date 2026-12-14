@@ -13,7 +13,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir -p work
-          unzip -q ./Al-Maher-Downloader.zip -d work
+          unzip -q ./*.zip -d work
           DIR=$(dirname "$(find work -name settings.gradle.kts | head -n 1)")
           echo "PROJECT_DIR=$DIR" >> "$GITHUB_ENV"
 
